@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ai-java-api-demo
+  server:
+    port: 8080 # 项目端口
+    # 大模型API配置（豆包为例）
+ai:
+    api:
+        key: ab11111 # 替换成自己的API Key
+        base-url: https://ark.cn-beijing.volces.com/api/v3/chat/completions # 豆包聊天接口地址
+        #https://open.volcengineapi.com/api/v1/chat/completions
+        model: ep-11111-msjxn # 模型名称
+
+# 日志配置（方便查看调用日志）
+logging:
+    level:
+        com.ai.demo: DEBUG
+    pattern:
+        console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
